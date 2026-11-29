@@ -944,6 +944,21 @@
    "time": "20:30",
    "url": "https://www.tusboletos.mx/evento/festival-internacional-de-musica-cancun-presenta-magno-concierto-de-clausura-en-su-xii-edicion-cancun",
    "type": "concert"
+  },
+  {
+   "venue": "Teatro de la Ciudad, Playa del Carmen",
+   "title": "Espectáculo Musical con Sabor a Broadway: “Actividad Paranormal”",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.tusboletos.mx/evento/espectaculo-musical-con-sabor-a-broadway-actividad-paranormal-playa-del-carmen"
+  },
+  {
+   "venue": "Teatro Alamos",
+   "title": "Timeless",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.tusboletos.mx/evento/timeless-cancun",
+   "type": "concert"
   }
  ]
 }
