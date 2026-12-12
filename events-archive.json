@@ -982,6 +982,21 @@
    "time": "20:00",
    "url": "https://www.tusboletos.mx/evento/royal-ukrainian-ballet-presenta-el-cascanueces-cancun",
    "type": "arts"
+  },
+  {
+   "venue": "Poliforum Benito Juárez",
+   "title": "Navidad con Lara Campos",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://www.tusboletos.mx/evento/navidad-con-lara-campos-cancun",
+   "type": "concert"
+  },
+  {
+   "venue": "Teatro Alamos",
+   "title": "Raúl Ornelas: “Homenaje a la locura”",
+   "date": "2026-12-11",
+   "time": "20:30",
+   "url": "https://www.tusboletos.mx/evento/raul-ornelas-homenaje-a-la-locura-cancun"
   }
  ]
 }
