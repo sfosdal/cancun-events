@@ -997,6 +997,22 @@
    "date": "2026-12-11",
    "time": "20:30",
    "url": "https://www.tusboletos.mx/evento/raul-ornelas-homenaje-a-la-locura-cancun"
+  },
+  {
+   "venue": "Teatro Alamos",
+   "title": "Hunty On Stage: Un Nuevo Guardian",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "url": "https://www.tusboletos.mx/evento/hunty-on-stage-un-nuevo-guardian-cancun",
+   "type": "concert"
+  },
+  {
+   "venue": "Teatro de la Ciudad, Playa del Carmen",
+   "title": "Coppelia ́s Presenta: El Tradicional Ballet Cascanueces",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.tusboletos.mx/evento/coppelias-presenta-el-tradicional-ballet-cascanueces-playa-del-carmen",
+   "type": "arts"
   }
  ]
 }
