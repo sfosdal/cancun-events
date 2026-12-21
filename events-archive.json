@@ -1021,6 +1021,22 @@
    "time": "21:00",
    "url": "https://www.tusboletos.mx/evento/espinoza-paz-en-concierto-cancun",
    "type": "concert"
+  },
+  {
+   "venue": "Elsewhere in Cancún",
+   "title": "Show de Navidad \"Espectáculo de Danza\"",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "url": "https://www.tusboletos.mx/evento/show-de-navidad-espectaculo-de-danza-playa-del-carmen",
+   "type": "arts"
+  },
+  {
+   "venue": "Teatro de Cancún",
+   "title": "Russian State Ballet Mary El presenta: \"El Cascanueces\"",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "url": "https://www.tusboletos.mx/evento/russian-state-ballet-mary-el-presenta-el-cascanueces-cancun",
+   "type": "arts"
   }
  ]
 }
